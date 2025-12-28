@@ -1,0 +1,6 @@
+CompileFlags:
+  Add:
+    - -I/lib/llvm-18/include/
+    - -I/home/peter/Desktop/projects/zyrox-template/include
+    - -xc
+    - -std=c11
