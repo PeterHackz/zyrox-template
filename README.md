@@ -17,20 +17,50 @@ sudo apt install llvm-18 llvm-18-dev clang-18
 
 ## Usage
 
-clone the repo:
+### Clone The Repository
 
 ```shell
 git clone --recurse-submodules https://github.com/PeterHackz/zyrox-template.git
 cd zyrox-template
 ```
 
-initialize cmake:
+### Initialize CMake
 
 ```shell
 cmake -S . -B build -DCMAKE_C_COMPILER=/usr/bin/clang -DCMAKE_CXX_COMPILER=/usr/bin/clang++
 ```
 
-compile the project:
+### Setup Python
+
+There are 2 options:
+
+-   Use a virtual environment (recommended):
+
+    ```bash
+    # Create a virtual environment
+    python3 -m venv .venv
+
+    # Activate the env
+    source .venv/bin/activate
+
+    pip install -r deps/zyrox/requirements.txt
+    ```
+
+-   Install Globally:
+
+    ```bash
+    pip install -r deps/zyrox/requirements.txt
+    ```
+
+### Compile The Project
+
+Before compiling, if you installed `requirements.txt` in a virtual environment, make sure it is activated first. If not, activate it with:
+
+```shell
+source .venv/bin/activate
+```
+
+Finally, build the project with:
 
 ```shell
 cmake --build build

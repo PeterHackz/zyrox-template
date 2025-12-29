@@ -2,3 +2,4 @@
 /deps/quickjs/CMakeLists.txt
 build
 /template
+.venv
